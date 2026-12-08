@@ -1,7 +1,15 @@
 {
  "version": 1,
  "jour": "2026-12-08",
- "taches": [],
+ "taches": [
+  {
+   "id": "gel:premieres-gelees",
+   "type": "gel",
+   "alerte": true,
+   "titre": "⚠ Gel ce soir (−2 °C)",
+   "detail": "Premières vraies gelées : paillis de chanvre à 15 cm sur la verveine citronnelle ; vérifier que les pots à emmailloter le sont et que l'olivier et le laurier-rose sont au hors-gel."
+  }
+ ],
  "reportees": [],
  "etat": {
   "arrosage": {
@@ -29,14 +37,22 @@
    "jeunes-plants-terre": "2026-12-08"
   },
   "engrais": {},
-  "une_fois": {},
-  "notifie": {},
+  "une_fois": {
+   "premieres-gelees": "2026-27"
+  },
+  "notifie": {
+   "jour": "2026-12-08",
+   "ids": [
+    "gel:premieres-gelees"
+   ]
+  },
   "passages": {
    "jour": "2026-12-08",
    "faits": [
-    "matin"
+    "matin",
+    "soir"
    ]
   }
  },
- "maj": "2026-12-08T08:40"
+ "maj": "2026-12-08T21:23"
 }
