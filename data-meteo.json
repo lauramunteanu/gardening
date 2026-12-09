@@ -1,40 +1,32 @@
 {
  "version": 1,
- "jour": "2026-12-08",
- "taches": [
-  {
-   "id": "gel:premieres-gelees",
-   "type": "gel",
-   "alerte": true,
-   "titre": "⚠ Gel ce soir (−2 °C)",
-   "detail": "Premières vraies gelées : paillis de chanvre à 15 cm sur la verveine citronnelle ; vérifier que les pots à emmailloter le sont et que l'olivier et le laurier-rose sont au hors-gel."
-  }
- ],
+ "jour": "2026-12-09",
+ "taches": [],
  "reportees": [],
  "etat": {
   "arrosage": {
    "bulbes-terrasse": "2026-11-24",
    "etagere": "2026-11-24",
    "balcon-hiver": "2026-11-24",
-   "balcon-ete": "2026-12-08",
+   "balcon-ete": "2026-12-09",
    "rosiers-50": "2026-11-24",
    "rosier-black-magic": "2026-11-24",
-   "rosier-roald-dahl": "2026-12-08",
-   "pivoine": "2026-12-08",
-   "iris": "2026-12-08",
-   "muguet": "2026-12-08",
-   "lavande": "2026-12-08",
-   "gaura": "2026-12-08",
+   "rosier-roald-dahl": "2026-12-09",
+   "pivoine": "2026-12-09",
+   "iris": "2026-12-09",
+   "muguet": "2026-12-09",
+   "lavande": "2026-12-09",
+   "gaura": "2026-12-09",
    "ail-pots": "2026-11-24",
    "cima-di-rapa": "2026-11-24",
-   "batavia": "2026-12-08",
+   "batavia": "2026-12-09",
    "bac": "2026-11-24",
-   "agapanthe": "2026-12-08",
-   "hortensias": "2026-12-08",
-   "arbustes-pot": "2026-12-08",
-   "legumes-pots-ete": "2026-12-08",
-   "potager-ete": "2026-12-08",
-   "jeunes-plants-terre": "2026-12-08"
+   "agapanthe": "2026-12-09",
+   "hortensias": "2026-12-09",
+   "arbustes-pot": "2026-12-09",
+   "legumes-pots-ete": "2026-12-09",
+   "potager-ete": "2026-12-09",
+   "jeunes-plants-terre": "2026-12-09"
   },
   "engrais": {},
   "une_fois": {
@@ -47,12 +39,12 @@
    ]
   },
   "passages": {
-   "jour": "2026-12-08",
+   "jour": "2026-12-09",
    "faits": [
     "matin",
     "soir"
    ]
   }
  },
- "maj": "2026-12-08T21:23"
+ "maj": "2026-12-09T21:53"
 }
