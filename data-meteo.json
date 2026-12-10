@@ -1,50 +1,56 @@
 {
  "version": 1,
- "jour": "2026-12-09",
- "taches": [],
+ "jour": "2026-12-10",
+ "taches": [
+  {
+   "id": "arrosage:etagere",
+   "type": "arrosage",
+   "titre": "Vérifier l'arrosage",
+   "detail": "Étagère de la terrasse (petits pots de bulbes, Cool Wave, iberis, joubarbes) : sous l'avancée, pas d'arrosage supposé depuis le 24 nov. : arroser si sec à 3–4 cm."
+  }
+ ],
  "reportees": [],
  "etat": {
   "arrosage": {
-   "bulbes-terrasse": "2026-11-24",
-   "etagere": "2026-11-24",
-   "balcon-hiver": "2026-11-24",
-   "balcon-ete": "2026-12-09",
-   "rosiers-50": "2026-11-24",
-   "rosier-black-magic": "2026-11-24",
-   "rosier-roald-dahl": "2026-12-09",
-   "pivoine": "2026-12-09",
-   "iris": "2026-12-09",
-   "muguet": "2026-12-09",
-   "lavande": "2026-12-09",
-   "gaura": "2026-12-09",
-   "ail-pots": "2026-11-24",
+   "bulbes-terrasse": "2026-12-10",
+   "etagere": "2026-12-10",
+   "balcon-hiver": "2026-12-10",
+   "balcon-ete": "2026-12-10",
+   "rosiers-50": "2026-12-10",
+   "rosier-black-magic": "2026-12-10",
+   "rosier-roald-dahl": "2026-12-10",
+   "pivoine": "2026-12-10",
+   "iris": "2026-12-10",
+   "muguet": "2026-12-10",
+   "lavande": "2026-12-10",
+   "gaura": "2026-12-10",
+   "ail-pots": "2026-12-10",
    "cima-di-rapa": "2026-11-24",
-   "batavia": "2026-12-09",
-   "bac": "2026-11-24",
-   "agapanthe": "2026-12-09",
-   "hortensias": "2026-12-09",
-   "arbustes-pot": "2026-12-09",
-   "legumes-pots-ete": "2026-12-09",
-   "potager-ete": "2026-12-09",
-   "jeunes-plants-terre": "2026-12-09"
+   "batavia": "2026-12-10",
+   "bac": "2026-12-10",
+   "agapanthe": "2026-12-10",
+   "hortensias": "2026-12-10",
+   "arbustes-pot": "2026-12-10",
+   "legumes-pots-ete": "2026-12-10",
+   "potager-ete": "2026-12-10",
+   "jeunes-plants-terre": "2026-12-10"
   },
   "engrais": {},
   "une_fois": {
    "premieres-gelees": "2026-27"
   },
   "notifie": {
-   "jour": "2026-12-08",
+   "jour": "2026-12-10",
    "ids": [
-    "gel:premieres-gelees"
+    "arrosage:etagere"
    ]
   },
   "passages": {
-   "jour": "2026-12-09",
+   "jour": "2026-12-10",
    "faits": [
-    "matin",
-    "soir"
+    "matin"
    ]
   }
  },
- "maj": "2026-12-09T21:53"
+ "maj": "2026-12-10T10:33"
 }
