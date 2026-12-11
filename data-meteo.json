@@ -1,39 +1,32 @@
 {
  "version": 1,
- "jour": "2026-12-10",
- "taches": [
-  {
-   "id": "arrosage:etagere",
-   "type": "arrosage",
-   "titre": "Vérifier l'arrosage",
-   "detail": "Étagère de la terrasse (petits pots de bulbes, Cool Wave, iberis, joubarbes) : sous l'avancée, pas d'arrosage supposé depuis le 24 nov. : arroser si sec à 3–4 cm."
-  }
- ],
+ "jour": "2026-12-11",
+ "taches": [],
  "reportees": [],
  "etat": {
   "arrosage": {
-   "bulbes-terrasse": "2026-12-10",
+   "bulbes-terrasse": "2026-12-11",
    "etagere": "2026-12-10",
-   "balcon-hiver": "2026-12-10",
-   "balcon-ete": "2026-12-10",
-   "rosiers-50": "2026-12-10",
-   "rosier-black-magic": "2026-12-10",
-   "rosier-roald-dahl": "2026-12-10",
-   "pivoine": "2026-12-10",
-   "iris": "2026-12-10",
-   "muguet": "2026-12-10",
-   "lavande": "2026-12-10",
-   "gaura": "2026-12-10",
-   "ail-pots": "2026-12-10",
+   "balcon-hiver": "2026-12-11",
+   "balcon-ete": "2026-12-11",
+   "rosiers-50": "2026-12-11",
+   "rosier-black-magic": "2026-12-11",
+   "rosier-roald-dahl": "2026-12-11",
+   "pivoine": "2026-12-11",
+   "iris": "2026-12-11",
+   "muguet": "2026-12-11",
+   "lavande": "2026-12-11",
+   "gaura": "2026-12-11",
+   "ail-pots": "2026-12-11",
    "cima-di-rapa": "2026-11-24",
-   "batavia": "2026-12-10",
-   "bac": "2026-12-10",
-   "agapanthe": "2026-12-10",
-   "hortensias": "2026-12-10",
-   "arbustes-pot": "2026-12-10",
-   "legumes-pots-ete": "2026-12-10",
-   "potager-ete": "2026-12-10",
-   "jeunes-plants-terre": "2026-12-10"
+   "batavia": "2026-12-11",
+   "bac": "2026-12-11",
+   "agapanthe": "2026-12-11",
+   "hortensias": "2026-12-11",
+   "arbustes-pot": "2026-12-11",
+   "legumes-pots-ete": "2026-12-11",
+   "potager-ete": "2026-12-11",
+   "jeunes-plants-terre": "2026-12-11"
   },
   "engrais": {},
   "une_fois": {
@@ -46,11 +39,12 @@
    ]
   },
   "passages": {
-   "jour": "2026-12-10",
+   "jour": "2026-12-11",
    "faits": [
-    "matin"
+    "matin",
+    "soir"
    ]
   }
  },
- "maj": "2026-12-10T10:33"
+ "maj": "2026-12-11T21:49"
 }
