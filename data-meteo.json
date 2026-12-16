@@ -1,49 +1,65 @@
 {
  "version": 1,
- "jour": "2026-12-14",
- "taches": [],
+ "jour": "2026-12-16",
+ "taches": [
+  {
+   "id": "arrosage:cima-di-rapa",
+   "type": "arrosage",
+   "titre": "Vérifier l'arrosage",
+   "detail": "Cima di rapa (jardinière terre cuite, sous l'avancée) : sous l'avancée, pas d'arrosage supposé depuis le 24 nov. : arroser si sec à 3–4 cm."
+  },
+  {
+   "id": "engrais:herbes-cuisine",
+   "type": "engrais",
+   "titre": "Engrais",
+   "detail": "Herbes de cuisine (basilic, coriandre, laitue) : engrais liquide algues ou feuillage, demi-dose."
+  }
+ ],
  "reportees": [],
  "etat": {
   "arrosage": {
    "bulbes-terrasse": "2026-12-13",
    "etagere": "2026-12-10",
    "balcon-hiver": "2026-12-13",
-   "balcon-ete": "2026-12-14",
+   "balcon-ete": "2026-12-16",
    "rosiers-50": "2026-12-13",
    "rosier-black-magic": "2026-12-13",
-   "rosier-roald-dahl": "2026-12-14",
-   "pivoine": "2026-12-14",
-   "iris": "2026-12-14",
-   "muguet": "2026-12-14",
-   "lavande": "2026-12-14",
-   "gaura": "2026-12-14",
+   "rosier-roald-dahl": "2026-12-16",
+   "pivoine": "2026-12-16",
+   "iris": "2026-12-16",
+   "muguet": "2026-12-16",
+   "lavande": "2026-12-16",
+   "gaura": "2026-12-16",
    "ail-pots": "2026-12-13",
-   "cima-di-rapa": "2026-11-24",
-   "batavia": "2026-12-14",
+   "cima-di-rapa": "2026-12-16",
+   "batavia": "2026-12-16",
    "bac": "2026-12-13",
-   "agapanthe": "2026-12-14",
-   "hortensias": "2026-12-14",
-   "arbustes-pot": "2026-12-14",
-   "legumes-pots-ete": "2026-12-14",
-   "potager-ete": "2026-12-14",
-   "jeunes-plants-terre": "2026-12-14"
+   "agapanthe": "2026-12-16",
+   "hortensias": "2026-12-16",
+   "arbustes-pot": "2026-12-16",
+   "legumes-pots-ete": "2026-12-16",
+   "potager-ete": "2026-12-16",
+   "jeunes-plants-terre": "2026-12-16"
   },
-  "engrais": {},
+  "engrais": {
+   "herbes-cuisine": "2026-12-16"
+  },
   "une_fois": {
    "premieres-gelees": "2026-27"
   },
   "notifie": {
-   "jour": "2026-12-10",
+   "jour": "2026-12-16",
    "ids": [
-    "arrosage:etagere"
+    "arrosage:cima-di-rapa",
+    "engrais:herbes-cuisine"
    ]
   },
   "passages": {
-   "jour": "2026-12-14",
+   "jour": "2026-12-16",
    "faits": [
     "matin"
    ]
   }
  },
- "maj": "2026-12-14T08:51"
+ "maj": "2026-12-16T13:21"
 }
