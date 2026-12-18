@@ -1,6 +1,6 @@
 {
  "version": 1,
- "jour": "2026-12-17",
+ "jour": "2026-12-18",
  "taches": [],
  "reportees": [],
  "etat": {
@@ -8,25 +8,25 @@
    "bulbes-terrasse": "2026-12-13",
    "etagere": "2026-12-10",
    "balcon-hiver": "2026-12-13",
-   "balcon-ete": "2026-12-17",
+   "balcon-ete": "2026-12-18",
    "rosiers-50": "2026-12-13",
    "rosier-black-magic": "2026-12-13",
-   "rosier-roald-dahl": "2026-12-17",
-   "pivoine": "2026-12-17",
-   "iris": "2026-12-17",
-   "muguet": "2026-12-17",
-   "lavande": "2026-12-17",
-   "gaura": "2026-12-17",
+   "rosier-roald-dahl": "2026-12-18",
+   "pivoine": "2026-12-18",
+   "iris": "2026-12-18",
+   "muguet": "2026-12-18",
+   "lavande": "2026-12-18",
+   "gaura": "2026-12-18",
    "ail-pots": "2026-12-13",
    "cima-di-rapa": "2026-12-16",
-   "batavia": "2026-12-17",
+   "batavia": "2026-12-18",
    "bac": "2026-12-13",
-   "agapanthe": "2026-12-17",
-   "hortensias": "2026-12-17",
-   "arbustes-pot": "2026-12-17",
-   "legumes-pots-ete": "2026-12-17",
-   "potager-ete": "2026-12-17",
-   "jeunes-plants-terre": "2026-12-17"
+   "agapanthe": "2026-12-18",
+   "hortensias": "2026-12-18",
+   "arbustes-pot": "2026-12-18",
+   "legumes-pots-ete": "2026-12-18",
+   "potager-ete": "2026-12-18",
+   "jeunes-plants-terre": "2026-12-18"
   },
   "engrais": {
    "herbes-cuisine": "2026-12-16"
@@ -42,12 +42,11 @@
    ]
   },
   "passages": {
-   "jour": "2026-12-17",
+   "jour": "2026-12-18",
    "faits": [
-    "matin",
-    "soir"
+    "matin"
    ]
   }
  },
- "maj": "2026-12-17T17:31"
+ "maj": "2026-12-18T07:33"
 }
