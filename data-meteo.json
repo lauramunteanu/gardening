@@ -1,39 +1,32 @@
 {
  "version": 1,
- "jour": "2026-12-20",
- "taches": [
-  {
-   "id": "arrosage:etagere",
-   "type": "arrosage",
-   "titre": "Vérifier l'arrosage",
-   "detail": "Étagère de la terrasse (petits pots de bulbes, Cool Wave, iberis, joubarbes) : sous l'avancée, pas d'arrosage supposé depuis le 10 déc. : arroser si sec à 3–4 cm."
-  }
- ],
+ "jour": "2026-12-21",
+ "taches": [],
  "reportees": [],
  "etat": {
   "arrosage": {
-   "bulbes-terrasse": "2026-12-20",
+   "bulbes-terrasse": "2026-12-21",
    "etagere": "2026-12-20",
-   "balcon-hiver": "2026-12-20",
-   "balcon-ete": "2026-12-20",
-   "rosiers-50": "2026-12-20",
-   "rosier-black-magic": "2026-12-20",
-   "rosier-roald-dahl": "2026-12-20",
-   "pivoine": "2026-12-20",
-   "iris": "2026-12-20",
-   "muguet": "2026-12-20",
-   "lavande": "2026-12-20",
-   "gaura": "2026-12-20",
-   "ail-pots": "2026-12-20",
+   "balcon-hiver": "2026-12-21",
+   "balcon-ete": "2026-12-21",
+   "rosiers-50": "2026-12-21",
+   "rosier-black-magic": "2026-12-21",
+   "rosier-roald-dahl": "2026-12-21",
+   "pivoine": "2026-12-21",
+   "iris": "2026-12-21",
+   "muguet": "2026-12-21",
+   "lavande": "2026-12-21",
+   "gaura": "2026-12-21",
+   "ail-pots": "2026-12-21",
    "cima-di-rapa": "2026-12-16",
-   "batavia": "2026-12-20",
-   "bac": "2026-12-20",
-   "agapanthe": "2026-12-20",
-   "hortensias": "2026-12-20",
-   "arbustes-pot": "2026-12-20",
-   "legumes-pots-ete": "2026-12-20",
-   "potager-ete": "2026-12-20",
-   "jeunes-plants-terre": "2026-12-20"
+   "batavia": "2026-12-21",
+   "bac": "2026-12-21",
+   "agapanthe": "2026-12-21",
+   "hortensias": "2026-12-21",
+   "arbustes-pot": "2026-12-21",
+   "legumes-pots-ete": "2026-12-21",
+   "potager-ete": "2026-12-21",
+   "jeunes-plants-terre": "2026-12-21"
   },
   "engrais": {
    "herbes-cuisine": "2026-12-16"
@@ -48,12 +41,11 @@
    ]
   },
   "passages": {
-   "jour": "2026-12-20",
+   "jour": "2026-12-21",
    "faits": [
-    "matin",
-    "soir"
+    "matin"
    ]
   }
  },
- "maj": "2026-12-20T18:44"
+ "maj": "2026-12-21T08:18"
 }
